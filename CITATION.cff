@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Swarm-of-drones motion performance from 3D design simulation: simulation code and data"
+authors:
+  - family-names: "Adilbekov"
+    given-names: "Nursultan"
+    affiliation: "Ala-Too International University, Bishkek, Kyrgyzstan"
+version: "1.0.0"
+date-released: "2026-12-12"
+license: MIT

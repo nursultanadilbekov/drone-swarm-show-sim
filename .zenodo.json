@@ -1,0 +1,9 @@
+{
+  "title": "Swarm-of-drones motion performance from 3D design simulation: simulation code and data",
+  "upload_type": "software",
+  "description": "Simulator, experiment scripts and results (results.json) for the preprint 'Developing Swarm-of-Drones Motion Performance Based on 3D Design Simulation: A Low-Cost Pipeline for Off-the-Shelf FPV Quadrotors'. All vehicle, camera and radio parameters are assumed; no hardware data.",
+  "creators": [{"name": "Adilbekov, Nursultan", "affiliation": "Ala-Too International University"}],
+  "license": "MIT",
+  "keywords": ["drone swarm", "drone show", "minimum-snap", "Betaflight", "ExpressLRS", "simulation"],
+  "version": "1.0.0"
+}
