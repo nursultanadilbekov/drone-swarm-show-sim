@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25116217.svg)](https://doi.org/10.5281/zenodo.25116217)
+
 # Swarm-of-drones motion performance from 3D design simulation
 
 Code and data for the preprint **"Developing Swarm-of-Drones Motion Performance Based on 3D Design Simulation: A Low-Cost Pipeline for Off-the-Shelf FPV Quadrotors"** (Adilbekov Nursultan, Ala-Too International University, 2026).

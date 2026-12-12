@@ -6,5 +6,6 @@ authors:
     given-names: "Nursultan"
     affiliation: "Ala-Too International University, Bishkek, Kyrgyzstan"
 version: "1.0.0"
+doi: 10.5281/zenodo.25116217
 date-released: "2026-12-12"
 license: MIT
