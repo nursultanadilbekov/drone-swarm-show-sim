@@ -7,7 +7,6 @@ controller, CRSF 11-bit command quantisation, optional reactive separation layer
 All plant and sensor parameters are ASSUMED (no hardware yet); see PARAMS.
 """
 import numpy as np
-from planner import N
 
 G = 9.81
 PARAMS = dict(
@@ -47,6 +46,7 @@ def simulate(show, latency, noise, seeds, comp=True, safety=False, fault=None,
     fault: None or dict(drone=i, t0=..., t1=...) -> link freeze (last command held).
     Returns dict of per-run metrics (+ trajectories if record)."""
     P_ = PARAMS
+    N = show.N
     B = len(latency)
     dt = P_["dt"]; ce = P_["ctrl_every"]; dtc = dt * ce
     T = show.T if duration is None else duration
